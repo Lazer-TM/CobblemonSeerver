@@ -1,0 +1,2 @@
+# CobblemonSeerver
+tos
